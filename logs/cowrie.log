@@ -1,0 +1,63 @@
+2026-07-18T10:04:21.289658Z [-] Reading configuration from ['etc/cowrie.cfg']
+2026-07-18T10:04:21.717265Z [-] Python Version 3.13.12 (main, Feb  4 2026, 15:06:39) [GCC 15.2.0]
+2026-07-18T10:04:21.717296Z [-] Twisted Version 26.4.0
+2026-07-18T10:04:21.717304Z [-] Cowrie Version 3.0.3.dev1+g5e930f918
+2026-07-18T10:04:21.717309Z [-] Sensor UUID: f2809d36-8261-11f1-872b-08002763b005
+2026-07-18T10:04:21.720073Z [-] Loaded output engine: jsonlog
+2026-07-18T10:04:21.720895Z [twisted.scripts._twistd_unix.UnixAppLogger#info] twistd 26.4.0 (/home/kali/cowrie/cowrie-env/bin/python3 3.13.12) starting up.
+2026-07-18T10:04:21.720935Z [twisted.scripts._twistd_unix.UnixAppLogger#info] reactor class: twisted.internet.epollreactor.EPollReactor.
+2026-07-18T10:04:21.728363Z [-] CowrieSSHFactory starting on 2222
+2026-07-18T10:04:21.728873Z [cowrie.ssh.factory.CowrieSSHFactory#info] Starting factory <cowrie.ssh.factory.CowrieSSHFactory object at 0x7f67d33ef620>
+2026-07-18T10:04:21.938159Z [-] Ready to accept SSH connections
+2026-07-18T10:05:20.821201Z [cowrie.ssh.factory.CowrieSSHFactory] New connection: 127.0.0.1:51994 (127.0.0.1:2222) [session: 8e80c803cc54]
+2026-07-18T10:05:20.821777Z [HoneyPotSSHTransport,0,127.0.0.1] Remote SSH version: SSH-2.0-OpenSSH_10.3p1 Debian-1
+2026-07-18T10:05:20.829182Z [HoneyPotSSHTransport,0,127.0.0.1] SSH client hassh fingerprint: eeca2460550b9ded084ecf2f70a75356
+2026-07-18T10:05:20.829709Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] kex alg=b'curve25519-sha256' key alg=b'ssh-ed25519'
+2026-07-18T10:05:20.829792Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] outgoing: b'aes128-ctr' b'hmac-sha2-256' b'none'
+2026-07-18T10:05:20.829826Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] incoming: b'aes128-ctr' b'hmac-sha2-256' b'none'
+2026-07-18T10:05:28.646108Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] NEW KEYS
+2026-07-18T10:05:28.646619Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] starting service b'ssh-userauth'
+2026-07-18T10:05:28.661615Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'root' trying auth b'none'
+2026-07-18T10:05:44.911073Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'root' trying auth b'password'
+2026-07-18T10:05:44.911683Z [HoneyPotSSHTransport,0,127.0.0.1] login attempt [b'root'/b'password123'] succeeded
+2026-07-18T10:05:44.911969Z [HoneyPotSSHTransport,0,127.0.0.1] Initialized emulated server as architecture: linux-x64-lsb
+2026-07-18T10:05:44.912167Z [cowrie.ssh.userauth.HoneyPotSSHUserAuthServer#debug] b'root' authenticated with b'password'
+2026-07-18T10:05:44.912278Z [cowrie.ssh.transport.HoneyPotSSHTransport#debug] starting service b'ssh-connection'
+2026-07-18T10:05:44.912513Z [cowrie.ssh.connection.CowrieSSHConnection#debug] got channel b'session' request
+2026-07-18T10:05:44.912619Z [cowrie.ssh.session.HoneyPotSSHSession#info] channel open
+2026-07-18T10:05:44.912666Z [cowrie.ssh.connection.CowrieSSHConnection#debug] got global b'no-more-sessions@openssh.com' request
+2026-07-18T10:05:44.989827Z [twisted.conch.ssh.session#info] Handling pty request: b'xterm-256color' (51, 235, 0, 0)
+2026-07-18T10:05:44.989963Z [SSHChannel session (0) on SSHService b'ssh-connection' on HoneyPotSSHTransport,0,127.0.0.1] Terminal Size: 235 51
+2026-07-18T10:05:44.990294Z [SSHChannel session (0) on SSHService b'ssh-connection' on HoneyPotSSHTransport,0,127.0.0.1] request_env: COLORTERM=truecolor
+2026-07-18T10:05:44.990533Z [SSHChannel session (0) on SSHService b'ssh-connection' on HoneyPotSSHTransport,0,127.0.0.1] request_env: LANG=en_US.UTF-8
+2026-07-18T10:05:44.990748Z [twisted.conch.ssh.session#info] Getting shell
+2026-07-18T10:05:48.779308Z [HoneyPotSSHTransport,0,127.0.0.1] CMD: admin
+2026-07-18T10:05:48.780094Z [HoneyPotSSHTransport,0,127.0.0.1] Command not found: admin 
+2026-07-18T10:05:56.796357Z [HoneyPotSSHTransport,0,127.0.0.1] CMD: moon
+2026-07-18T10:05:56.796853Z [HoneyPotSSHTransport,0,127.0.0.1] Command not found: moon 
+2026-07-18T10:05:58.863397Z [HoneyPotSSHTransport,0,127.0.0.1] CMD: apple
+2026-07-18T10:05:58.863832Z [HoneyPotSSHTransport,0,127.0.0.1] Command not found: apple 
+2026-07-18T10:06:03.950781Z [HoneyPotSSHTransport,0,127.0.0.1] CMD: admin123
+2026-07-18T10:06:03.951200Z [HoneyPotSSHTransport,0,127.0.0.1] Command not found: admin123 
+2026-07-18T10:06:12.091445Z [HoneyPotSSHTransport,0,127.0.0.1] CMD: annad234
+2026-07-18T10:06:12.092420Z [HoneyPotSSHTransport,0,127.0.0.1] Command not found: annad234 
+2026-07-18T10:06:49.579415Z [HoneyPotSSHTransport,0,127.0.0.1] CMD: commander
+2026-07-18T10:06:49.580331Z [HoneyPotSSHTransport,0,127.0.0.1] Command not found: commander 
+2026-07-18T10:06:53.876944Z [HoneyPotSSHTransport,0,127.0.0.1] CMD: tractor
+2026-07-18T10:06:53.877363Z [HoneyPotSSHTransport,0,127.0.0.1] Command not found: tractor 
+2026-07-18T10:06:59.331012Z [HoneyPotSSHTransport,0,127.0.0.1] CMD: 1234567890
+2026-07-18T10:06:59.331480Z [HoneyPotSSHTransport,0,127.0.0.1] Command not found: 1234567890 
+2026-07-18T10:07:59.819301Z [cowrie.shell.protocol.HoneyPotInteractiveProtocol#warn] Received unhandled keyID: b'\x1a'
+2026-07-18T10:08:01.219012Z [HoneyPotSSHTransport,0,127.0.0.1] CMD: 
+2026-07-18T10:08:04.143243Z [cowrie.shell.protocol.HoneyPotInteractiveProtocol#warn] Received unhandled keyID: b'\x13'
+2026-07-18T10:08:04.620657Z [cowrie.shell.protocol.HoneyPotInteractiveProtocol#warn] Received unhandled keyID: b'\x17'
+2026-07-18T10:08:30.550986Z [HoneyPotSSHTransport,0,127.0.0.1] Received CTRL-D, exiting..
+2026-07-18T10:08:30.551194Z [twisted.conch.ssh.session#info] exitCode: 0
+2026-07-18T10:08:30.551254Z [cowrie.ssh.connection.CowrieSSHConnection#debug] sending request b'exit-status'
+2026-07-18T10:08:30.551531Z [HoneyPotSSHTransport,0,127.0.0.1] Closing TTY Log: var/lib/cowrie/tty/2ead836d5f9f0bb94e52f22cdb46c965862f0208f1f44fbe78a450862f41a4c8 after 165.6 seconds
+2026-07-18T10:08:30.551888Z [cowrie.ssh.connection.CowrieSSHConnection#info] sending close 0
+2026-07-18T10:08:30.552353Z [cowrie.ssh.session.HoneyPotSSHSession#info] remote close
+2026-07-18T10:08:30.555218Z [HoneyPotSSHTransport,0,127.0.0.1] Got remote error, code 11 reason: b'disconnected by user'
+2026-07-18T10:08:30.555489Z [HoneyPotSSHTransport,0,127.0.0.1] avatar root logging out
+2026-07-18T10:08:30.555548Z [cowrie.ssh.transport.HoneyPotSSHTransport#info] connection lost
+2026-07-18T10:08:30.555584Z [HoneyPotSSHTransport,0,127.0.0.1] Connection lost after 189.7 seconds
